@@ -1,0 +1,43 @@
+# Build artifacts
+build/
+*.so
+*.dylib
+*.a
+*.dll
+*.h
+*.exe
+
+# Go
+bin/
+main
+go.work
+go.work.sum
+coverage.out
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Android
+.gradle/
+local.properties
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store

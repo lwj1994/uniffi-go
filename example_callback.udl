@@ -1,0 +1,9 @@
+namespace example {
+    void set_logger(LoggerCallback logger);
+    void log_message(string message);
+};
+
+[Callback]
+interface LoggerCallback {
+    void on_log(string message, i64 timestamp);
+};

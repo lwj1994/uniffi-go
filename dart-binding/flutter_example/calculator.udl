@@ -1,0 +1,17 @@
+// Calculator API definition
+namespace calculator {
+    i64 add(i64 a, i64 b);
+    i64 subtract(i64 a, i64 b);
+    i64 multiply(i64 a, i64 b);
+    
+    [Throws=ArithmeticError]
+    i64 divide(i64 a, i64 b);
+    
+    boolean equal(i64 a, i64 b);
+};
+
+[Error]
+enum ArithmeticError {
+    "DivideByZero",
+    "Overflow",
+};

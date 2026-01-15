@@ -1,0 +1,14 @@
+name: uniffi_go
+description: Dart runtime library for uniffi-go generated bindings.
+version: 0.1.0
+repository: https://github.com/aspect-build/uniffi-go
+
+environment:
+  sdk: ^3.1.0
+
+dependencies:
+  ffi: ^2.1.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
